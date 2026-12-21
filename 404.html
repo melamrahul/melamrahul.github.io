@@ -1,754 +1,387 @@
+---
+---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#128C7E">
-<meta name="description" content="YT-Ai is permanently discontinued. A personal farewell guided by conscience, faith and hope for a new beginning in 2027.">
-<meta name="robots" content="index,follow">
-
-<title>YT-Ai — A New Beginning | 2027</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --brand:#128C7E;
-  --brand-dark:#087568;
-  --brand-light:#E9F7F3;
-  --ink:#142D29;
-  --muted:#687B76;
-  --line:#E6EEEB;
-  --white:#FFFFFF;
-  --page:#FFFFFF;
-}
-
-* {
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
-
-html { scroll-behavior:smooth; }
-
-body {
-  background:var(--page);
-  color:var(--ink);
-  font-family:'DM Sans',sans-serif;
-  -webkit-font-smoothing:antialiased;
-}
-
-.container {
-  width:min(1100px,calc(100% - 40px));
-  margin:auto;
-}
-
-/* HEADER */
-
-header {
-  height:76px;
-  display:flex;
-  align-items:center;
-  border-bottom:1px solid var(--line);
-  background:rgba(255,255,255,.95);
-}
-
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
-
-.logo {
-  font-weight:800;
-  font-size:23px;
-  letter-spacing:-1px;
-}
-
-.logo span { color:var(--brand); }
-
-.nav-label {
-  color:var(--brand-dark);
-  background:var(--brand-light);
-  border:1px solid #D5EEE6;
-  border-radius:30px;
-  padding:8px 13px;
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:1px;
-}
-
-/* HERO */
-
-.hero {
-  position:relative;
-  overflow:hidden;
-  text-align:center;
-  padding:105px 20px 90px;
-  background:
-    radial-gradient(ellipse at 50% 0%,rgba(18,140,126,.14),transparent 55%),
-    linear-gradient(180deg,#F3FAF7 0%,#FFFFFF 100%);
-}
-
-.hero:before,
-.hero:after {
-  content:"✦";
-  position:absolute;
-  color:rgba(18,140,126,.12);
-  font-size:55px;
-}
-
-.hero:before {
-  top:95px;
-  left:12%;
-}
-
-.hero:after {
-  bottom:100px;
-  right:12%;
-}
-
-.hero-content {
-  position:relative;
-  z-index:1;
-  max-width:800px;
-  margin:auto;
-  animation:fadeUp 1s ease both;
-}
-
-.year-tag {
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  background:white;
-  border:1px solid #DCEFE8;
-  padding:9px 16px;
-  border-radius:40px;
-  color:var(--brand-dark);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
-  box-shadow:0 5px 20px rgba(18,64,54,.04);
-}
-
-.year-tag span {
-  color:var(--brand);
-  font-size:15px;
-}
-
-.hero h1 {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(43px,7vw,76px);
-  font-weight:500;
-  line-height:1.15;
-  letter-spacing:-2px;
-  margin:32px 0 22px;
-}
-
-.hero h1 span { color:var(--brand); }
-
-.hero-description {
-  max-width:630px;
-  margin:auto;
-  color:var(--muted);
-  font-size:15px;
-  line-height:2;
-}
-
-.hero-bottom {
-  margin-top:34px;
-  color:var(--brand-dark);
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:.6px;
-}
-
-/* ANNOUNCEMENT */
-
-.announcement-section { padding:85px 0; }
-
-.section-label {
-  text-align:center;
-  color:var(--brand);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:2px;
-  text-transform:uppercase;
-}
-
-.section-title {
-  text-align:center;
-  font-family:'Playfair Display',serif;
-  font-size:36px;
-  font-weight:500;
-  margin:15px 0;
-  letter-spacing:-.8px;
-}
-
-.section-intro {
-  text-align:center;
-  max-width:580px;
-  margin:0 auto 42px;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.9;
-}
-
-.letter {
-  max-width:780px;
-  margin:auto;
-  padding:43px;
-  border:1px solid var(--line);
-  border-radius:20px;
-  background:white;
-  box-shadow:0 15px 45px rgba(18,64,54,.06);
-}
-
-.letter-heading {
-  display:flex;
-  align-items:center;
-  gap:14px;
-  margin-bottom:27px;
-}
-
-.letter-icon {
-  width:48px;
-  height:48px;
-  display:grid;
-  place-items:center;
-  border-radius:14px;
-  color:var(--brand);
-  background:var(--brand-light);
-  font-size:22px;
-}
-
-.letter-heading strong { font-size:14px; }
-
-.letter-heading small {
-  display:block;
-  margin-top:5px;
-  color:var(--muted);
-  font-size:11px;
-}
-
-.letter h2 {
-  font-family:'Playfair Display',serif;
-  font-size:27px;
-  font-weight:500;
-  margin-bottom:21px;
-}
-
-.letter p {
-  color:#586D67;
-  font-size:14px;
-  line-height:2.05;
-  margin-bottom:17px;
-}
-
-.letter p:last-child { margin-bottom:0; }
-
-.letter .highlight {
-  color:var(--brand-dark);
-  font-weight:700;
-}
-
-/* FAITH */
-
-.faith-section {
-  padding:75px 20px;
-  text-align:center;
-  background:linear-gradient(140deg,#F0F9F5,#E8F6F1);
-  border-top:1px solid #E0F0E9;
-  border-bottom:1px solid #E0F0E9;
-}
-
-.cross {
-  width:58px;
-  height:58px;
-  margin:0 auto 23px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:white;
-  color:var(--brand);
-  font-size:26px;
-  box-shadow:0 5px 20px rgba(18,64,54,.06);
-}
-
-.faith-section h2 {
-  font-family:'Playfair Display',serif;
-  font-size:34px;
-  font-weight:500;
-  margin-bottom:19px;
-}
-
-.verse {
-  max-width:680px;
-  margin:auto;
-  font-family:'Playfair Display',serif;
-  color:var(--brand-dark);
-  font-size:23px;
-  line-height:1.7;
-  font-style:italic;
-}
-
-.verse-reference {
-  margin-top:17px;
-  color:var(--brand);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
-}
-
-.faith-description {
-  max-width:570px;
-  margin:25px auto 0;
-  color:var(--muted);
-  font-size:13px;
-  line-height:2;
-}
-
-/* NEW YEAR */
-
-.new-year {
-  padding:90px 20px;
-  text-align:center;
-}
-
-.new-year-card {
-  position:relative;
-  overflow:hidden;
-  max-width:850px;
-  margin:auto;
-  padding:60px 30px;
-  background:#128C7E;
-  border-radius:22px;
-  color:white;
-  box-shadow:0 20px 50px rgba(18,140,126,.16);
-}
-
-.new-year-card:before {
-  content:"2027";
-  position:absolute;
-  font-size:150px;
-  font-weight:800;
-  color:rgba(255,255,255,.06);
-  top:5px;
-  left:50%;
-  transform:translateX(-50%);
-  white-space:nowrap;
-}
-
-.new-year-content {
-  position:relative;
-  z-index:1;
-}
-
-.new-year-label {
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:3px;
-  color:#C9EEE3;
-}
-
-.new-year h2 {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(37px,6vw,58px);
-  font-weight:500;
-  margin:20px 0;
-}
-
-.new-year p {
-  max-width:570px;
-  margin:auto;
-  color:#E1F4ED;
-  font-size:14px;
-  line-height:2;
-}
-
-.new-year-sign {
-  margin-top:29px;
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:1px;
-}
-
-/* FAREWELL */
-
-.farewell {
-  text-align:center;
-  padding:20px 20px 80px;
-}
-
-.farewell h2 {
-  font-family:'Playfair Display',serif;
-  font-size:32px;
-  font-weight:500;
-  margin-bottom:17px;
-}
-
-.farewell p {
-  max-width:550px;
-  margin:auto;
-  color:var(--muted);
-  font-size:13px;
-  line-height:2;
-}
-
-.signature {
-  margin-top:29px;
-  color:var(--brand-dark);
-  font-size:14px;
-  font-weight:800;
-  letter-spacing:1px;
-}
-
-.signature small {
-  display:block;
-  color:var(--muted);
-  font-size:11px;
-  font-weight:400;
-  margin-top:7px;
-  letter-spacing:0;
-}
-
-/* FOOTER */
-
-footer {
-  padding:27px 0;
-  background:#F7FAF9;
-  border-top:1px solid var(--line);
-}
-
-.footer {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:16px;
-}
-
-.footer-logo {
-  font-size:14px;
-  font-weight:800;
-}
-
-.footer-logo span { color:var(--brand); }
-
-.footer-info {
-  color:var(--muted);
-  font-size:10px;
-  line-height:1.9;
-  text-align:right;
-}
-
-/* ANIMATION */
-
-@keyframes fadeUp {
-  from {
-    opacity:0;
-    transform:translateY(22px);
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3081429485965110" crossorigin="anonymous"></script>
+  <title>YouTube to MP3 Converter (320kbps) — Free & Fast | YT-Ai</title>
+  <meta name="description" content="YT-Ai — Free YouTube to MP3 converter. Convert any YouTube video to high-quality MP3 (up to 320kbps) instantly. No registration, no signup. Works on all devices.">
+  <meta name="keywords" content="youtube to mp3, yt-ai, youtube converter, mp3 downloader, 320kbps, free audio converter, youtube to mp3 320kbps, download youtube audio">
+  <meta name="author" content="YT-Ai">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="generator" content="YT-Ai">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="canonical" href="https://melamrahul.github.io/yt-ai/">
+  <link rel="alternate" hreflang="x-default" href="https://melamrahul.github.io/yt-ai/">
+  <link rel="alternate" hreflang="en" href="https://melamrahul.github.io/yt-ai/">
+  <link rel="alternate" hreflang="es" href="https://melamrahul.github.io/yt-ai/lang/es/">
+  <link rel="alternate" hreflang="fr" href="https://melamrahul.github.io/yt-ai/lang/fr/">
+  <link rel="alternate" hreflang="id" href="https://melamrahul.github.io/yt-ai/lang/id/">
+  <link rel="alternate" hreflang="de" href="https://melamrahul.github.io/yt-ai/lang/de/">
+  <script>history.replaceState({}, "", location.origin + "/tools/youtube-to-mp3-converter/aa21fa5f-288f-457b-8cb6-7d097342afcf");</script>
+  <link rel="icon" type="image/x-icon" href="/yt-ai/assets/icons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="/yt-ai/assets/icons/icon192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/yt-ai/assets/icons/icon512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/yt-ai/assets/icons/apple-touch-icon.png">
+  <link rel="mask-icon" href="/yt-ai/assets/icons/icon192.png" color="#0d9488">
+
+  <link rel="manifest" href="/yt-ai/assets/pwa/manifest/en.json">
+  <meta name="theme-color" content="#0d9488" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="YT-Ai">
+  <meta name="application-name" content="YT-Ai">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YT-Ai">
+  <meta property="og:title" content="YouTube to MP3 Converter (320kbps) — Free & Fast">
+  <meta property="og:description" content="Convert YouTube videos to MP3 up to 320kbps. Free, no signup, works on phone and desktop.">
+  <meta property="og:url" content="https://melamrahul.github.io/yt-ai/">
+  <meta property="og:image" content="https://melamrahul.github.io/yt-ai/assets/icons/icon512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="YT-Ai — Free YouTube to MP3 Converter">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="de_DE">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="YouTube to MP3 Converter (320kbps) — Free & Fast">
+  <meta name="twitter:description" content="Convert YouTube videos to MP3 up to 320kbps. Free, no signup, works on mobile.">
+  <meta name="twitter:image" content="https://melamrahul.github.io/yt-ai/assets/icons/icon512.png">
+  <meta name="twitter:image:alt" content="YT-Ai — Free YouTube to MP3 Converter">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://tools.ruvs.in" crossorigin>
+  <link rel="preconnect" href="https://challenges.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="dns-prefetch" href="https://bauval.org">
+  <link rel="dns-prefetch" href="https://abscloud.org">
+  <link rel="dns-prefetch" href="https://img.youtube.com">
+  <link rel="dns-prefetch" href="https://www.youtube.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <link rel="stylesheet" href="/yt-ai/assets/paint/min.css?v={{ site.github.build_revision }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://melamrahul.github.io/yt-ai/#app",
+    "name": "YT-Ai YouTube to MP3 Converter",
+    "url": "https://melamrahul.github.io/yt-ai/",
+    "description": "Free online YouTube to MP3 converter with up to 320kbps audio quality.",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows, macOS, Android, iOS, Linux",
+    "browserRequirements": "Requires JavaScript",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "ratingCount": "1284"
+    }
   }
-  to {
-    opacity:1;
-    transform:translateY(0);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert a YouTube video to MP3?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Copy the YouTube video URL, paste it into the input above, choose your preferred audio quality (up to 320kbps), and click Download MP3. Your file will be ready in seconds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is YT-Ai free to use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, YT-Ai is completely free. There are no hidden fees, no signup required, and no watermarks added to your audio files."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What audio quality can I get?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can choose from 64kbps, 128kbps, 192kbps, 256kbps, and 320kbps MP3 output. For music, we recommend 320kbps for the best listening experience."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work on mobile phones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. YT-Ai is fully responsive and works on Android, iOS, tablets, and desktops without any app installation."
+        }
+      }
+    ]
   }
-}
+  </script>
 
-@media(max-width:600px) {
-  .hero { padding:75px 17px; }
-
-  .hero h1 { letter-spacing:-1.5px; }
-
-  .hero-description { font-size:13px; }
-
-  .announcement-section { padding:60px 0; }
-
-  .section-title { font-size:30px; }
-
-  .letter { padding:26px 21px; }
-
-  .letter h2 { font-size:23px; }
-
-  .letter p { font-size:13px; }
-
-  .faith-section { padding:60px 19px; }
-
-  .faith-section h2 { font-size:29px; }
-
-  .verse { font-size:20px; }
-
-  .new-year { padding:60px 16px; }
-
-  .new-year-card { padding:48px 20px; }
-
-  .farewell h2 { font-size:27px; }
-
-  .footer {
-    flex-direction:column;
-    align-items:flex-start;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://melamrahul.github.io/yt-ai/#website",
+    "url": "https://melamrahul.github.io/yt-ai/",
+    "name": "YT-Ai",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Organization",
+      "name": "YT-Ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://melamrahul.github.io/yt-ai/assets/icons/icon512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
   }
+  </script>
 
-  .footer-info { text-align:left; }
-}
+<link rel="stylesheet" href="/chunk/styles/feedback/feedback.css">
+<link rel="stylesheet" href="/chunk/styles/feedback/biscuit.css">
+<script>window.SSYFB_CFG={site:location.hostname==='melamrahul.github.io'?'portfolio':'ruvs',submitUrl:'https://pai.ruvs.in/api/feedback/submit',feedbackCss:'/chunk/styles/feedback/feedback.css',pupCss:'/chunk/styles/feedback/biscuit.css'};</script>
+<script src="/chunk/scripts/feedback/feedback.js" defer></script>
+<script src="/chunk/scripts/feedback/biscuit.js" defer></script>
+<script src="/chunk/scripts/feedback/feedback-boot.js" defer></script>
 
-@media(prefers-reduced-motion:reduce) {
-  html { scroll-behavior:auto; }
-  .hero-content { animation:none; }
-}
-</style>
 </head>
-
 <body>
 
-<header>
-  <div class="container nav">
-    <a class="logo" >
-      <span>YT-Ai</span>
-    </a>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="/yt-ai/assets/icons/icon192.png" alt="YT-Ai Logo" width="36" height="36">
+        <div class="brand-text">YT<span>-Ai</span></div>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="/yt-ai/legal/privacy">Privacy</a>
 
-    <div class="nav-label">
-      A PERSONAL ANNOUNCEMENT
+        <div class="lang-selector">
+          <button class="lang-btn" id="langBtn" aria-label="Select language">
+            <i class="fas fa-globe"></i> <span id="langLabel">EN</span>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <a href="/yt-ai/" class="active" data-lang="en">English</a>
+            <a href="/yt-ai/lang/es/" data-lang="es">Español</a>
+            <a href="/yt-ai/lang/fr/" data-lang="fr">Français</a>
+            <a href="/yt-ai/lang/id/" data-lang="id">Bahasa Indonesia</a>
+            <a href="/yt-ai/lang/de/" data-lang="de">Deutsch</a>
+          </div>
+        </div>
+
+        <button class="install-btn" id="installBtn">
+          <i class="fas fa-download"></i>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
     </div>
-  </div>
-</header>
+  </nav>
 
-<main>
+  <header class="hero">
+    <h1>YouTube to <span>MP3</span> Converter</h1>
+    <p>Convert any YouTube video to high-quality MP3 (up to 320kbps) instantly. Free, fast, and no registration required.</p>
+  </header>
 
-<!-- HERO -->
+  <main>
 
-<section class="hero">
-  <div class="hero-content">
+    <div class="converter-wrapper">
+      <div class="converter-card" id="main-card">
+        <div class="fmt-switch" role="tablist" aria-label="Format">
+          <a href="/yt-ai/" class="active" role="tab" aria-selected="true">
+            <i class="fas fa-music"></i> MP3 (audio)
+          </a>
+          <a href="/yt-ai/video/" role="tab" aria-selected="false">
+            <i class="fas fa-video"></i> MP4 (video)
+          </a>
+        </div>
+        <div class="input-group">
+          <input type="url" id="yt-url" placeholder="Paste YouTube video link here…" aria-label="YouTube video URL" autocomplete="off" spellcheck="false">
+          <button class="paste-btn" id="paste-btn" type="button" aria-label="Paste from clipboard" title="Paste from clipboard">
+            <i class="fas fa-clipboard"></i>
+          </button>
+        </div>
 
-    <div class="year-tag">
-      <span>✦</span>
-      A NEW CHAPTER · 2027
-    </div>
+        <div class="options-row">
+          <div class="quality-selector">
+            <label>Quality</label>
+            <div class="custom-select" id="audio-quality-select">
+              <div class="select-selected">128 kbps (Best)</div>
+              <div class="select-items">
+                <div data-value="64kbps">64 kbps (Low)</div>
+                <div data-value="128kbps" class="active">128 kbps (Best)</div>
+                <div data-value="192kbps">192 kbps (Good)</div>
+                <div data-value="256kbps">256 kbps (High)</div>
+                <div data-value="320kbps">320 kbps (Ultra)</div>
+              </div>
+            </div>
+          </div>
+          <button class="btn-download" id="btn-go" type="button">
+            <i class="fas fa-download"></i> Download MP3
+          </button>
+        </div>
 
-    <h1>
-      Some Chapters End.<br>
-      <span>New Beginnings Await.</span>
-    </h1>
+        <div class="status-message" id="statusMsg">
+          <i class="fas fa-shield-alt"></i> Secure &amp; anonymous
+        </div>
 
-    <p class="hero-description">
-      As one year comes to a close and another begins,
-      I have decided to bring the YT-Ai journey to an end.
-      I move forward with gratitude for the past,
-      a clear conscience, and faith in what lies ahead.
-    </p>
+        <div class="captcha-label">Complete the captcha to start download</div>
+        <div id="turnstile-container" class="turnstile-container"></div>
 
-    <div class="hero-bottom">
-      YT-AI &nbsp;·&nbsp; A JOURNEY REMEMBERED
-    </div>
+      </div>
 
-  </div>
-</section>
+      <div class="converter-card result-card" id="rahul-container" style="display:none">
+        <div class="result-meta" id="video-preview">
+          <img id="video-thumb" class="result-thumb" alt="Video thumbnail" src="">
+          <div class="result-text">
+            <div class="video-title" id="video-title">—</div>
+            <div class="video-channel" id="video-channel"></div>
+          </div>
+        </div>
 
-<!-- PERSONAL LETTER -->
+        <br><div class="result-divider"></div>
 
-<section class="announcement-section">
-  <div class="container">
+        <br><div class="result-progress">
+          <div class="big-loader" id="infinity-loader"></div>
+          <div class="big-status" id="status-label">Starting…</div>
+        </div>
 
-    <div class="section-label">
-      A NOTE FROM THE FOUNDER
-    </div>
+        <div id="status-box" style="display:none"></div>
+      </div>
 
-    <h2 class="section-title">
-      A Personal Goodbye
-    </h2>
+      <button id="download-btn" type="button" style="display:none">Didn't get? Download File</button>
+      <span id="user-known" style="display:none"></span>
 
-    <p class="section-intro">
-      Some decisions take time. Some require courage.
-      This is one of those decisions.
-    </p>
-
-    <article class="letter">
-
-      <div class="letter-heading">
-        <div class="letter-icon">✉</div>
-        <div>
-          <strong>A Message of Gratitude</strong>
-          <small>From · Founder of YT-Ai</small>
+      <div id="success-view" class="success-card">
+        <div class="success-title">Download started! 🎉</div>
+        <p class="success-sub">Didn't start automatically? Use the button below.</p>
+        <div class="success-actions">
+          <button class="format-btn" type="button" onclick="resetUI()">↺ Convert another</button>
+          <button class="format-btn format-btn-donate" type="button" onclick="window.location.href='/yt-ai/donate/en'">❤️ Donate</button>
+          <button id="manual-download-btn" class="btn-manual" type="button" onclick="manualDownload()">Didn't get? Download File</button>
         </div>
       </div>
-
-      <h2>Dear Visitors and Supporters,</h2>
-
-      <p>
-        What started as an idea became a meaningful part
-        of my journey. YT-Ai gave me opportunities to
-        learn, experiment, build, and grow through
-        technology. Every challenge and every experience
-        taught me something valuable.
-      </p>
-
-      <p>
-        But as time passed, I began to reflect more deeply
-        on the direction I was taking and the kind of work
-        I wanted my life to represent.
-      </p>
-
-      <p>
-        Through prayer, reflection, and my faith in Jesus
-        Christ, I felt encouraged to reconsider whether
-        continuing to operate YouTube-to-MP3 conversion
-        services was consistent with my conscience and
-        personal convictions.
-      </p>
-
-      <p>
-        After giving this decision serious thought,
-        I have chosen to <span class="highlight">
-        permanently discontinue YT-Ai and its
-        YouTube-to-MP3 conversion services.</span>
-      </p>
-
-      <p>
-        I do not see this as a failure. I see it as an
-        opportunity to move forward with greater clarity,
-        responsibility, and integrity.
-      </p>
-
-      <p>
-        To everyone who visited, used, or supported
-        YT-Ai, thank you. Your presence was part of
-        a journey I will always appreciate.
-      </p>
-
-      <p>
-        <span class="highlight">
-          Some things are worth leaving behind so we
-          can move forward with a peaceful heart.
-        </span>
-      </p>
-
-    </article>
-
-  </div>
-</section>
-
-<!-- FAITH -->
-
-<section class="faith-section">
-
-  <div class="container">
-
-    <div class="cross">✝</div>
-
-    <h2>My Faith. My Direction. My Tomorrow.</h2>
-
-    <div class="verse">
-      "For we walk by faith, not by sight."
     </div>
 
-    <div class="verse-reference">
-      2 CORINTHIANS 5:7
-    </div>
-
-    <p class="faith-description">
-      My faith in Jesus Christ is an important part of
-      my life. It reminds me to seek wisdom, walk in
-      honesty, treat others with respect, and have
-      the courage to make difficult decisions.
-
-      I do not know everything the future holds,
-      but I choose to move forward with prayer,
-      humility, and hope.
-    </p>
-
-  </div>
-
-</section>
-
-<!-- NEW YEAR -->
-
-<section class="new-year">
-
-  <div class="new-year-card">
-
-    <div class="new-year-content">
-
-      <div class="new-year-label">
-        WELCOMING A NEW YEAR
-      </div>
-
-      <h2>Hello, 2027.</h2>
-
-      <p>
-        A new year is not simply another date on
-        the calendar. It is another opportunity
-        to learn, grow, become better, and make
-        choices that reflect who we truly want to be.
-
-        May the year ahead bring peace, wisdom,
-        purpose, and countless reasons to be grateful.
-      </p>
-
-      <div class="new-year-sign">
-        NEW YEAR. NEW PURPOSE. SAME FAITH.
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FAREWELL -->
-
-<section class="farewell">
-
-  <div class="container">
-
-    <h2>Thank You for Being Part of My Journey.</h2>
-
-    <p>
-      YT-Ai may be coming to an end, but my curiosity,
-      creativity, and desire to keep learning will continue.
-
-      I close this chapter with appreciation for the past
-      and hope for the future.
-
-      <br><br>
-
-      May God bless you and guide your journey too.
-    </p>
-
-    <div class="signature">
-      <small>Founder · YT-Ai</small>
-    </div>
-
-  </div>
-
-</section>
-
-</main>
-
-<footer>
-  <div class="container footer">
-
-    <div class="footer-logo">
-      YT-<span>Ai</span>
-      <div style="font-size:10px;font-weight:400;color:#687B76;margin-top:5px">
-        A chapter closed with gratitude.
+    <div class="bookmark-banner">
+      <div class="bookmark-inner">
+        <i class="fas fa-bookmark"></i>
+        <span>For next use, bookmark this page</span>
+        <span style="color: var(--border);">|</span>
+        <i class="fas fa-coffee"></i>
+        <a href="/yt-ai/donate/en" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
       </div>
     </div>
 
-    <div class="footer-info">
-      © <span id="year">2026</span> YT-Ai.<br>
-      Service permanently discontinued.
+    <section class="seo-section" id="features">
+      <h2>Why choose YT-Ai?</h2>
+      <p>YT-Ai is a modern, ad-friendly YouTube to MP3 converter built for speed and privacy. Whether you need music for offline listening, audio for a podcast, or just want to save a lecture, YT-Ai delivers high-quality MP3 files in seconds — no signup, no watermarks, no nonsense.</p>
+      <div class="seo-grid">
+        <div class="seo-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Lightning Fast</h3>
+          <p>Our converter processes YouTube links in seconds, delivering your MP3 file without delay.</p>
+        </div>
+        <div class="seo-card">
+          <i class="fas fa-lock"></i>
+          <h3>100% Secure</h3>
+          <p>No registration, no personal data required. Your conversions are private and encrypted.</p>
+        </div>
+        <div class="seo-card">
+          <i class="fas fa-music"></i>
+          <h3>High Quality Audio</h3>
+          <p>Choose from 64kbps up to 320kbps MP3 output. Perfect for music, podcasts, and more.</p>
+        </div>
+        <div class="seo-card">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>Works Everywhere</h3>
+          <p>Convert YouTube to MP3 on any device — desktop, tablet, or mobile. No app needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-block" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>How do I convert a YouTube video to MP3?</h3>
+        <p>Copy the YouTube video URL, paste it into the input above, choose your preferred audio quality (up to 320kbps), and click <strong>Download MP3</strong>. Your file will be ready in seconds.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is YT-Ai free to use?</h3>
+        <p>Yes — YT-Ai is completely free. There are no hidden fees, no signup required, and no watermarks added to your audio files.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What audio quality can I get?</h3>
+        <p>You can choose from 64kbps, 128kbps, 192kbps, 256kbps, and 320kbps MP3 output. For music, we recommend 320kbps for the best listening experience.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does it work on mobile phones?</h3>
+        <p>Absolutely. YT-Ai is fully responsive and works on Android, iOS, tablets, and desktops — no app installation required.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is it legal to download YouTube audio?</h3>
+        <p>Downloading copyrighted content may violate YouTube's Terms of Service. Please only convert videos you own or that are licensed for reuse. YT-Ai is intended for personal, non-commercial use.</p>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 <b>YT-Ai</b>. All rights reserved. Designed for speed and simplicity.</p>
+      <div class="footer-links">
+        <a href="/yt-ai/legal/privacy">Privacy Policy</a>
+        <a href="/yt-ai/legal/terms">Terms of Service</a>
+        <a href="/yt-ai/legal/dmca">DMCA</a>
+        <a href="/yt-ai/legal/contact">Contact</a>
+      </div>
     </div>
+  </footer>
 
+  <div class="global-loader" id="globalLoader">
+    <div class="global-spinner"></div>
   </div>
-</footer>
 
-<script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoaded&render=explicit" async defer></script>
 
+  <script src="/yt-ai/assets/native/comm/captcha.js?v={{ site.github.build_revision }}" defer></script>
+  <script src="/yt-ai/assets/native/utils.js?v={{ site.github.build_revision }}" defer></script>
+  <script src="/yt-ai/assets/native/min.js?v={{ site.github.build_revision }}" defer></script>
+  <script src="/yt-ai/assets/native/comm/install.js?v={{ site.github.build_revision }}" defer></script>
+  <script src="/yt-ai/assets/native/comm/pulse.js?v={{ site.github.build_revision }}" defer></script>
+  <script src="/yt-ai/assets/native/comm/sentinel.js?v={{ site.github.build_revision }}" defer></script>
+
+  <script data-cfasync="false" src="https://abscloud.org/1/443b42c34d2f923bcaedf407008b098c"></script>
+  <script data-cfasync="false" src="https://bauval.org/14/32e15f2082a75880a1c2e691c2bbf8db"></script>
 </body>
 </html>
